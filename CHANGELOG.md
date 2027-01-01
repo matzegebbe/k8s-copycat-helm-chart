@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.11](https://github.com/matzegebbe/k8s-copycat-helm-chart/compare/k8s-copycat-chart-v0.8.10...k8s-copycat-chart-v0.8.11) (2027-01-01)
+
+
+### Miscellaneous
+
+* **deps:** bump appVersion to v0.45.0 ([#50](https://github.com/matzegebbe/k8s-copycat-helm-chart/issues/50)) ([662b382](https://github.com/matzegebbe/k8s-copycat-helm-chart/commit/662b382e571bdee43b7c049b718693d6f11c8c12))
+
 ## [0.8.10](https://github.com/matzegebbe/k8s-copycat-helm-chart/compare/k8s-copycat-chart-v0.8.9...k8s-copycat-chart-v0.8.10) (2026-12-14)
 
 
